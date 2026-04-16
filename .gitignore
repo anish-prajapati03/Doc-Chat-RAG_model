@@ -1,0 +1,24 @@
+# Environment
+.env
+
+# Virtual environment
+venv/
+
+# ChromaDB generated folders
+chroma_db/
+chroma_db_*/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large PDF files (optional)
+document loaders/
