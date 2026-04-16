@@ -1,4 +1,4 @@
-# 📄 DocChat — PDF RAG Chatbot
+# 📄 DocuChat — PDF RAG Chatbot
 
 A powerful AI-powered PDF Question Answering chatbot built with LangChain, Mistral AI, ChromaDB, and Streamlit.
 Upload any PDF and ask questions about it in a beautiful chat UI.
@@ -18,7 +18,7 @@ Upload any PDF and ask questions about it in a beautiful chat UI.
 
 ## 🗂️ Project Structure
 
-Doc-Chat-RAG_model/
+DocuChat-RAG_model/
 │
 ├── .env                    # API keys (never commit this)
 ├── .gitignore
