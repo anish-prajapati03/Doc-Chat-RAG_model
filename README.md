@@ -39,8 +39,8 @@ DocuChat-RAG_model/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/pdf-rag-chatbot.git
-cd pdf-rag-chatbot
+git clone https://github.com/anish-prajapati03/DocuChat_RAG/
+cd DocuChat_RAG
 ```
 
 ### 2. Create virtual environment
