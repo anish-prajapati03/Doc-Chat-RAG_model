@@ -73,7 +73,7 @@ streamlit run app.py
 ---
 
 ## 🌐 Live Demo
-> Coming soon / [Deploy on Streamlit Cloud](https://streamlit.io/cloud)
+> https://docuchatanix.streamlit.app/
 
 ---
 
@@ -87,6 +87,10 @@ streamlit run app.py
 | ChromaDB | Vector store |
 | HuggingFace | Embeddings |
 | PyPDF | PDF parsing |
+
+## Author 
+Anish Prajapati
+
 
 ---
 
